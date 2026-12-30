@@ -1,1 +1,8 @@
-# easycap-update
+# 이지캡 자동등록 설치 파일
+
+이지캡 자동등록 프로그램의 설치 파일과 업데이트 정보를 두는 곳입니다.
+
+- 처음 설치할 때: [가장 새 설치 파일 받기](https://github.com/pjwwww-ai/easycap-update/raw/main/easycap-setup.exe)
+- 이미 설치했을 때: 프로그램을 켜면 새 버전이 있는지 스스로 확인합니다. 따로 받을 필요가 없습니다.
+
+`latest.json`은 프로그램이 읽는 파일입니다. 서명이 들어 있어서 손으로 고치면 업데이트가 멈춥니다.
